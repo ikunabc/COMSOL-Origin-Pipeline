@@ -4,7 +4,7 @@
 
 ## 启动
 
-到 [Releases](https://github.com/ikunabc/comsol-origin-quick-processing/releases/latest) 下载 Windows x64 EXE，双击打开。如果下载的是 ZIP，先解压，再运行其中的 `COMSOLOrigin.exe`。
+到 [Releases](https://github.com/ikunabc/COMSOL-Origin-Pipeline/releases/latest) 下载 Windows x64 EXE，双击打开。如果下载的是 ZIP，先解压，再运行其中的 `COMSOLOrigin.exe`。
 
 不需要安装 Python 或 Git。首次启动需要解包，可能要等几十秒。
 
@@ -27,8 +27,8 @@
 在 Windows x64、Python 3.11 或 3.12 环境中安装 uv 后执行：
 
 ```powershell
-git clone --recurse-submodules https://github.com/ikunabc/comsol-origin-quick-processing.git
-cd comsol-origin-quick-processing
+git clone --recurse-submodules https://github.com/ikunabc/COMSOL-Origin-Pipeline.git
+cd COMSOL-Origin-Pipeline
 uv run --locked --group dev --group build poe build
 ```
 
