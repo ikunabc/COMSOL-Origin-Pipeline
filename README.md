@@ -25,11 +25,16 @@ cd COMSOL-Origin-Pipeline
 
 首次运行 `Setup-GUI.cmd` 会初始化 Git 子模块，并通过 `uv sync --locked` 创建 `.venv`、安装锁定的依赖。以后只需运行 `Start-GUI.cmd`。单独编辑 Origin 绘图参数可运行 `Origin-Settings.cmd`。
 
-如果克隆时没有下载子模块，重新执行：
+如果 `Setup-GUI.cmd` 在初始化子模块时退出，先在项目根目录运行 `git status`。如果提示不是 Git 仓库，且源码来自 Download ZIP，请按上面的命令重新克隆。源码压缩包不包含初始化子模块所需的 Git 元数据。
+
+已有 Git 工作区时，运行以下命令补齐依赖并检查状态：
 
 ```powershell
 git submodule update --init --recursive
+git submodule status --recursive
 ```
+
+若 `lib/comsol_csv_tool` 的提交号前仍有 `-`，说明子模块尚未初始化。检查上方下载错误；初始化成功后重新运行 `Setup-GUI.cmd` 完成依赖安装。
 
 ## 基本流程
 
