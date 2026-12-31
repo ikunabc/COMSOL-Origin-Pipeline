@@ -79,7 +79,7 @@ uv run --locked python main.py
 uv run --locked python main.py --check
 uv run --locked python main.py --dry-run
 uv run --locked python main.py --list-results
-uv run --locked python main.py --config config.example-csv.toml
+uv run --locked python main.py --config config.example-csv.toml --dry-run
 ```
 
 | 参数 | 作用 |
@@ -89,7 +89,13 @@ uv run --locked python main.py --config config.example-csv.toml
 | `--list-results` | 加载 MPH 模型并列出可用结果，不求解模型 |
 | `--config PATH` | 使用指定的配置文件 |
 
-CSV 模式不会启动 COMSOL，但正式运行仍会连接 Origin。项目内的 `data/input/example.csv` 是合成示例数据。
+上面的 CSV 示例只打印配置。`--dry-run` 跳过输入文件存在性检查，不能用来确认 CSV 可读。`--list-results` 只适用于 `[comsol].mode = "mph"`。
+
+要用仓库中的合成数据 `data/input/example.csv` 实际绘图，请确认已安装并授权 Origin，再运行以下命令。CSV 模式不会启动 COMSOL。
+
+```powershell
+uv run --locked python main.py --config config.example-csv.toml
+```
 
 ## 项目结构
 
