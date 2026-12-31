@@ -8,7 +8,7 @@
 
 ### Windows 发布版
 
-从 [Releases](https://github.com/ikunabc/COMSOL-Origin-Pipeline/releases/latest) 下载 EXE，双击启动。发布版不需要安装 Python 或 Git，但电脑仍需安装并授权 COMSOL 和 Origin 2024/2024b/2025/2025b。
+从 [Releases](https://github.com/ikunabc/COMSOL-Origin-Pipeline/releases/latest) 下载。使用前需安装并授权 COMSOL 和 Origin 2024/2024b/2025/2025b。
 
 详细说明见 [Windows 发布版](docs/WINDOWS_EXE.md)。
 
