@@ -8,7 +8,7 @@
 
 ### Windows 发布版
 
-从 [Releases](https://github.com/ikunabc/comsol-origin-quick-processing/releases/latest) 下载 EXE，双击启动。发布版不需要安装 Python 或 Git，但电脑仍需安装并授权 COMSOL 和 Origin 2024/2024b/2025/2025b。
+从 [Releases](https://github.com/ikunabc/COMSOL-Origin-Pipeline/releases/latest) 下载 EXE，双击启动。发布版不需要安装 Python 或 Git，但电脑仍需安装并授权 COMSOL 和 Origin 2024/2024b/2025/2025b。
 
 详细说明见 [Windows 发布版](docs/WINDOWS_EXE.md)。
 
@@ -17,8 +17,8 @@
 需要 Git、uv、64 位 Python 3.11 或 3.12，以及已安装并授权的 COMSOL 和 Origin。
 
 ```powershell
-git clone --recurse-submodules https://github.com/ikunabc/comsol-origin-quick-processing.git
-cd comsol-origin-quick-processing
+git clone --recurse-submodules https://github.com/ikunabc/COMSOL-Origin-Pipeline.git
+cd COMSOL-Origin-Pipeline
 .\Setup-GUI.cmd
 .\Start-GUI.cmd
 ```

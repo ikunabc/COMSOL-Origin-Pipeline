@@ -1,5 +1,5 @@
 COMSOL Origin Quick Processing 0.1.0
-Source: https://github.com/ikunabc/comsol-origin-quick-processing
+Source: https://github.com/ikunabc/COMSOL-Origin-Pipeline
 
 This distribution includes Python and third-party open-source components.
 Their copyrights and license terms remain with their respective authors.
